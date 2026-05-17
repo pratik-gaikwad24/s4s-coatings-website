@@ -1,0 +1,99 @@
+/* ============================================================
+   S4S COATINGS — CSS VARIABLES
+   Design tokens: colors, typography, spacing, shadows
+   ============================================================ */
+
+:root {
+  /* ── Brand Colors ── */
+  --orange:        #E87722;
+  --orange-dark:   #C4601A;
+  --orange-light:  #F5A555;
+  --orange-pale:   #FEF3E8;
+
+  --navy:          #1B2A4A;
+  --navy-light:    #243660;
+  --navy-pale:     #EEF1F7;
+
+  /* ── Neutral Palette ── */
+  --white:         #FFFFFF;
+  --off-white:     #F8F7F4;
+  --light-grey:    #F1EFE9;
+  --mid-grey:      #E0DDD6;
+  --dark-grey:     #6B6B6B;
+
+  /* ── Text Colors ── */
+  --text-primary:  #1A1A1A;
+  --text-secondary:#5A5A5A;
+  --text-muted:    #888888;
+  --text-white:    #FFFFFF;
+
+  /* ── Border ── */
+  --border:        #E0DDD6;
+  --border-light:  #F0EDE8;
+  --border-dark:   #C8C4BC;
+
+  /* ── Shadows ── */
+  --shadow-sm:     0 2px 8px  rgba(0, 0, 0, 0.06);
+  --shadow-md:     0 4px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg:     0 12px 48px rgba(0, 0, 0, 0.12);
+  --shadow-orange: 0 8px 24px rgba(232, 119, 34, 0.40);
+
+  /* ── WhatsApp / Call ── */
+  --whatsapp:      #25D366;
+  --whatsapp-dark: #1DA851;
+  --call-green:    #34B7F1;
+
+  /* ── Typography ── */
+  --font-display:  "Playfair Display", serif;
+  --font-body:     "DM Sans", sans-serif;
+  --font-mono:     "DM Mono", monospace;
+
+  /* ── Font Sizes ── */
+  --text-xs:   10px;
+  --text-sm:   12px;
+  --text-base: 14px;
+  --text-md:   16px;
+  --text-lg:   18px;
+  --text-xl:   22px;
+  --text-2xl:  28px;
+  --text-3xl:  36px;
+  --text-4xl:  48px;
+
+  /* ── Spacing ── */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+
+  /* ── Layout ── */
+  --page-px:   60px;
+  --nav-h:     76px;
+  --topbar-h:  38px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 999px;
+
+  /* ── Transitions ── */
+  --ease-fast:   all 0.18s ease;
+  --ease-normal: all 0.25s ease;
+  --ease-slow:   all 0.45s ease;
+
+  /* ── Z-index scale ── */
+  --z-base:    1;
+  --z-above:   10;
+  --z-dropdown:100;
+  --z-sticky:  200;
+  --z-overlay: 900;
+  --z-float:   999;
+  --z-modal:   1000;
+}

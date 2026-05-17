@@ -1,0 +1,80 @@
+{
+  "name": "s4s-coatings",
+  "version": "1.0.0",
+  "description": "Official website for S4S Coatings — Shaping the future of construction chemicals. Epoxy / PU / EPU Flooring, Wall Coating, Waterproofing, Anti-Corrosive Coating.",
+  "author": {
+    "name": "Mr. Rahul Parse",
+    "email": "s4scoatings@yahoo.com",
+    "url": "https://www.s4scoatings.com"
+  },
+  "homepage": "https://www.s4scoatings.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/s4scoatings/website.git"
+  },
+  "keywords": [
+    "epoxy flooring",
+    "PU flooring",
+    "EPU flooring",
+    "ESD flooring",
+    "industrial flooring",
+    "construction chemicals",
+    "S4S Coatings",
+    "Pimpri-Chinchwad",
+    "Maharashtra",
+    "India"
+  ],
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "npx serve . --listen 3000",
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "build": "bash build.sh",
+    "test": "node assets/tests/robot_tests.js",
+    "test:watch": "nodemon --watch assets/tests --exec 'node assets/tests/robot_tests.js'",
+    "lint:css": "npx stylelint 'assets/css/**/*.css'",
+    "lint:js": "npx eslint 'assets/js/**/*.js'",
+    "preview": "npx serve dist --listen 8080",
+    "clean": "rm -rf dist",
+    "validate:html": "npx html-validate index.html 404.html offline.html"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "html-validate": "^8.0.0",
+    "live-server": "^1.2.2",
+    "nodemon": "^3.0.0",
+    "serve": "^14.0.0",
+    "stylelint": "^15.0.0",
+    "stylelint-config-standard": "^34.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "browserslist": [
+    "> 0.5%",
+    "last 2 versions",
+    "not dead",
+    "not IE 11"
+  ],
+  "eslintConfig": {
+    "env": {
+      "browser": true,
+      "es2022": true
+    },
+    "parserOptions": {
+      "ecmaVersion": 2022,
+      "sourceType": "module"
+    },
+    "rules": {
+      "no-unused-vars": "warn",
+      "no-console": "off"
+    }
+  },
+  "stylelint": {
+    "extends": "stylelint-config-standard",
+    "rules": {
+      "custom-property-pattern": null,
+      "selector-class-pattern": null
+    }
+  }
+}

@@ -1,0 +1,81 @@
+/* ============================================================
+   S4S COATINGS — MAIN CSS ENTRY POINT
+   Import order matters — do not rearrange
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+@import './variables.css';
+@import './base.css';
+@import './animations.css';
+@import './components.css';
+@import './responsive.css';
+
+/* ============================================================
+   PAGE-LEVEL LAYOUT WRAPPERS
+   Structural layout that ties sections together
+   ============================================================ */
+
+/* ── About section wrapper ── */
+.about-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  padding: var(--space-24) var(--page-px);
+  background: var(--white);
+}
+
+/* ── Services section ── */
+.svc-section {
+  background: var(--off-white);
+}
+.svc-hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* ── All services section ── */
+.allsvc {
+  background: var(--navy);
+  padding: 70px var(--page-px);
+}
+
+/* ── Gallery section ── */
+.gallery-section {
+  background: var(--white);
+}
+.gal-intro {
+  text-align: center;
+  max-width: 580px;
+  margin: 0 auto 48px;
+}
+.gal-intro .eyebrow { justify-content: center; }
+
+/* ── Why Us section ── */
+.why-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  padding: var(--space-24) var(--page-px);
+  background: var(--white);
+}
+
+/* ── Clients section ── */
+.clients-section {
+  background: var(--off-white);
+}
+
+/* ── Contact section ── */
+.contact-wrap {
+  background: var(--off-white);
+  padding: var(--space-24) var(--page-px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}

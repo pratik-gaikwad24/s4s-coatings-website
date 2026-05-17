@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Offline — S4S Coatings</title>
+  <link rel="icon" href="assets/icons/favicon.ico"/>
+  <style>
+    :root {
+      --orange: #E87722;
+      --navy:   #1B2A4A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #F8F7F4;
+      color: #1A1A1A;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+    .logo {
+      width: 64px; height: 64px;
+      background: var(--navy);
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 32px; font-weight: 900; color: var(--orange);
+      margin: 0 auto 20px;
+      font-family: serif;
+    }
+    h1 {
+      font-size: 28px; font-weight: 700;
+      color: var(--navy); margin-bottom: 8px;
+    }
+    .tagline {
+      font-size: 12px; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--orange); margin-bottom: 32px; font-weight: 600;
+    }
+    .icon {
+      font-size: 72px; margin-bottom: 24px;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50%       { transform: scale(1.06); }
+    }
+    h2 { font-size: 22px; color: var(--navy); margin-bottom: 12px; }
+    p  { font-size: 15px; color: #5A5A5A; line-height: 1.7; max-width: 360px; margin: 0 auto 28px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 24px; border-radius: 4px;
+      font-size: 14px; font-weight: 600; text-decoration: none;
+      transition: all .2s; border: 2px solid transparent;
+    }
+    .btn-primary { background: var(--orange); color: white; }
+    .btn-primary:hover { background: #C4601A; }
+    .btn-outline { background: transparent; color: var(--navy); border-color: var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: white; }
+    .contact-info {
+      margin-top: 40px;
+      padding: 20px 28px;
+      background: white;
+      border: 1px solid #E0DDD6;
+      border-radius: 8px;
+      max-width: 340px;
+      width: 100%;
+    }
+    .contact-info h3 {
+      font-size: 11px; font-weight: 700; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--orange); margin-bottom: 14px;
+    }
+    .contact-row {
+      display: flex; align-items: center; gap: 10px;
+      margin-bottom: 10px; font-size: 14px;
+    }
+    .contact-row:last-child { margin-bottom: 0; }
+    .contact-row a { color: var(--navy); font-weight: 500; text-decoration: none; }
+    .contact-row a:hover { color: var(--orange); }
+    footer {
+      margin-top: 40px; font-size: 12px;
+      color: #888; padding-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logo">S</div>
+  <h1>S4S Coatings</h1>
+  <div class="tagline">Shaping the future of construction chemicals</div>
+
+  <div class="icon">&#128267;</div>
+  <h2>You're Offline</h2>
+  <p>It looks like you've lost your internet connection. Please check your network and try again.</p>
+
+  <div class="actions">
+    <a href="/" class="btn btn-primary" onclick="location.reload()">
+      &#8635; Try Again
+    </a>
+    <a href="tel:+919921103277" class="btn btn-outline">
+      &#128222; Call Us
+    </a>
+  </div>
+
+  <div class="contact-info">
+    <h3>Contact S4S Coatings</h3>
+    <div class="contact-row">
+      <span>&#128222;</span>
+      <a href="tel:+919921103277">+91 9921103277</a>
+    </div>
+    <div class="contact-row">
+      <span>&#128241;</span>
+      <a href="https://wa.me/919921103277" target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+    <div class="contact-row">
+      <span>&#9993;</span>
+      <a href="mailto:s4scoatings@yahoo.com">s4scoatings@yahoo.com</a>
+    </div>
+    <div class="contact-row">
+      <span>&#128205;</span>
+      <span style="color:#5A5A5A">Pimpri-Chinchwad, Maharashtra 411033</span>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 S4S Coatings &mdash; Director: Mr. Rahul Parse
+  </footer>
+
+</body>
+</html>

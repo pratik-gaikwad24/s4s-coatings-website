@@ -1,0 +1,22 @@
+# ============================================================
+#  S4S COATINGS — robots.txt
+#  SEO crawler rules
+#  See: https://www.robotstxt.org/
+# ============================================================
+
+# ── Allow all search engines ──
+User-agent: *
+Allow: /
+
+# ── Disallow dev/test/build files ──
+Disallow: /dist/
+Disallow: /assets/tests/
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: /build.sh
+
+# ── Sitemap location ──
+Sitemap: https://www.s4scoatings.com/sitemap.xml
+
+# ── Crawl delay (optional — be polite) ──
+Crawl-delay: 1

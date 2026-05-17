@@ -1,0 +1,128 @@
+{
+  "name": "S4S Coatings",
+  "short_name": "S4S Coatings",
+  "description": "S4S Coatings — Shaping the future of construction chemicals. Epoxy / PU / EPU Flooring | Wall Coating | Waterproofing | Anti-Corrosive Coating",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#E87722",
+  "background_color": "#FFFFFF",
+  "lang": "en-IN",
+  "categories": ["business", "construction", "industrial"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192x192-0.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-192x192-1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/icon-192x192-2.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-192x192-3.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-192x192-4.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-192x192-5.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512x512-0.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512x512-1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/icon-512x512-2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512x512-3.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512x512-4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512x512-5.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "assets/images/unnamed.webp",
+      "sizes": "800x600",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "S4S Coatings Homepage"
+    },
+    {
+      "src": "assets/images/unnamed1.webp",
+      "sizes": "800x600",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "S4S Coatings Services"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Call Us",
+      "short_name": "Call",
+      "description": "Call S4S Coatings directly",
+      "url": "tel:+919921103277",
+      "icons": [{ "src": "assets/icons/icon-192x192-0.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "WhatsApp",
+      "short_name": "WhatsApp",
+      "description": "Chat on WhatsApp",
+      "url": "https://wa.me/919921103277",
+      "icons": [{ "src": "assets/icons/icon-192x192-4.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Get a Quote",
+      "short_name": "Quote",
+      "description": "Request a free consultation",
+      "url": "/index.html#contact",
+      "icons": [{ "src": "assets/icons/icon-192x192-1.png", "sizes": "192x192" }]
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}

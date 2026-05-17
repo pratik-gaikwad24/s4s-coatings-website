@@ -1,0 +1,101 @@
+/* ============================================================
+   S4S COATINGS — ANIMATIONS
+   Keyframes, scroll-reveal, transitions, loaders
+   ============================================================ */
+
+/* ── Keyframes ── */
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(32px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+  50%       { transform: scale(1.06); box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+}
+
+@keyframes pulsecall {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(232, 119, 34, 0.5); }
+  50%       { transform: scale(1.06); box-shadow: 0 0 0 12px rgba(232, 119, 34, 0); }
+}
+
+@keyframes bounceY {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-6px); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes heroZoom {
+  from { transform: scale(1.05); }
+  to   { transform: scale(1); }
+}
+
+/* ── Scroll Reveal — single elements ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Scroll Reveal — staggered children ── */
+.rc > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.rc.visible > *:nth-child(1)  { opacity: 1; transform: none; transition-delay: 0.04s; }
+.rc.visible > *:nth-child(2)  { opacity: 1; transform: none; transition-delay: 0.10s; }
+.rc.visible > *:nth-child(3)  { opacity: 1; transform: none; transition-delay: 0.16s; }
+.rc.visible > *:nth-child(4)  { opacity: 1; transform: none; transition-delay: 0.22s; }
+.rc.visible > *:nth-child(5)  { opacity: 1; transform: none; transition-delay: 0.28s; }
+.rc.visible > *:nth-child(6)  { opacity: 1; transform: none; transition-delay: 0.34s; }
+.rc.visible > *:nth-child(7)  { opacity: 1; transform: none; transition-delay: 0.40s; }
+.rc.visible > *:nth-child(8)  { opacity: 1; transform: none; transition-delay: 0.46s; }
+.rc.visible > *:nth-child(9)  { opacity: 1; transform: none; transition-delay: 0.52s; }
+.rc.visible > *:nth-child(10) { opacity: 1; transform: none; transition-delay: 0.58s; }
+
+/* ── Float Buttons Pulse ── */
+.float-whatsapp { animation: pulse 2.5s ease-in-out infinite; }
+.float-call     { animation: pulsecall 2.5s ease-in-out infinite 0.4s; }
+
+/* ── Hero image Ken Burns ── */
+.hero-slide.active .hero-slide-bg {
+  animation: heroZoom 8s ease-out forwards;
+}
+
+/* ── Bounce arrow ── */
+.bounce { animation: bounceY 2s ease-in-out infinite; }
